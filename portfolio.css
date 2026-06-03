@@ -1,0 +1,158 @@
+@charset "UTF-8";
+
+body {
+    background: #1e3260;
+    font: normal 15pt Arial;     
+    text-align: center;  
+    color: white;
+}
+
+
+.apresentacao {
+    background: #1e293b;      
+    margin: 40px auto;
+    width: 90%;
+    padding: 25px 25px 25px 25px;    
+    text-align: center;         
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px #0000004d;   
+}
+
+.perfil {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%; /* deixa redonda */
+    object-fit: cover; /* evita distorção */
+    border: 3px solid white;
+}
+
+.servicos {
+    display: flex;
+    justify-content: center;
+    gap: 100px; /* espaço entre os itens */ 
+    flex-wrap: wrap;
+    text-align: center;
+                        
+}
+
+.catalogo {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%; /* deixa redonda */
+    object-fit: cover; /* evita distorção */
+    border: 3px solid white;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px; /* trava o tamanho do bloco */
+}
+
+.contato {
+    background: #1e293b;   
+    font-weight: bold;   
+    margin: 40px auto;
+    width: 90%;
+    padding: 25px 25px 25px 25px;    
+    text-align: center;       
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px #0000004d;   
+}
+
+button {
+      width: 400px;
+      padding:30px;
+      margin-top: 10px;      
+      font-size: 25px;
+      display: block;
+      margin: 0 auto;
+      font-weight: bold;
+      background: #f80000;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;      
+    }
+    .btn span {
+        animation: piscar 1s infinite;
+    }
+
+/* Escolha um tema */
+.tema {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin:auto;    
+    padding: 5px 5px 10px 5px;            
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px #0000004d; 
+}
+
+.temabtn {    
+    width: 10px;
+    height: 10px;
+    border-radius: 30%;    
+    border: 2px solid white;
+    margin-left: 5px;
+    cursor: pointer;        
+}
+
+/* Tema escolhido */
+.padrao {
+    background-color:  #1e3260; 
+    color: white;  
+}
+
+.dark {
+    background-color: #202328;  
+    color: white;
+}
+.dark .apresentacao {
+    background-color: #111316; 
+    color: white; 
+}
+.dark .contato {
+    background-color: #111316;  
+}
+
+.rust {
+    background-color: #b4a34f;
+    color: #5e2f03;
+}
+.rust .apresentacao {
+    background-color: #cfbb58d6; 
+    color: #5e2f03;
+}
+.rust .contato {
+    background-color: #cfbb58d6;  
+}
+
+.calm {
+    background-color: #86b998f3;
+    color: #082b16;
+}
+.calm .apresentacao {
+    background-color: #3d7250f9; 
+    color: #082b16;
+}
+.calm .contato {
+    background-color: #3d7250f9;  
+}
+
+.clean {
+    background-color: #a0a2a1;
+    color: #000000;
+}
+.clean .apresentacao {
+    background-color: #5453539e; 
+    color: #000000;
+}
+.clean .contato {
+    background-color: #5453539e;   
+}
+

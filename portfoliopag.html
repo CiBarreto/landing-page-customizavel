@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <header>      
+        <div class="tema">   
+            <h3>Escolha um tema:</h3>         
+            <div >
+                <button class="temabtn clean" onclick="mudarTema('clean')"></button>                                
+            </div>
+            
+            <div >
+                <button class="temabtn dark" onclick="mudarTema('dark')"></button>            
+            </div>
+            
+            <div >
+               <button class="temabtn rust" onclick="mudarTema('rust')"></button>             
+            </div>
+            
+            <div >
+                <button class="temabtn calm" onclick="mudarTema('calm')"></button>                 
+            </div>        
+            
+            <div >
+                <button class="temabtn padrao" onclick="mudarTema('padrao')"></button>                 
+            </div>             
+        </div>
+    </header>
+       
+
+    <div class="apresentacao">
+        <img src="midia/perfil1.png" alt="Foto de perfil" class="perfil">
+        <div>
+          <h1>Seu nome profissional</h1>
+          <h2>Sua profissão</h2>   
+        </div>       
+    </div>
+
+    <h2>Meus serviços</h2>
+
+    <div class="servicos">        
+        <div class="item">            
+            <img src="midia/serv1.png" alt="Foto de perfil" class="catalogo">
+            <h3>Serviço1</h3>
+        </div>
+
+        <div class="item">            
+            <img src="midia/serv2.png" alt="Foto de perfil" class="catalogo">
+            <h3>Serviço2</h3>
+        </div>
+
+        <div class="item">           
+            <img src="midia/serv3.png" alt="Foto de perfil" class="catalogo">
+            <h3>Serviço3</h3>
+        </div>
+    </div>
+    
+    <footer class="contato">
+        <p>Nome da empresa</p>
+        <p>Telefone</p>
+        <p>Email</p>
+        <p>Linkedin</p>
+        <p>Instagram</p>
+        <p>Endereço com cidade</p>
+    </footer>
+        
+    <button class="btn" onclick="gerar()"><span>Personalizar Portifólio</span></button>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

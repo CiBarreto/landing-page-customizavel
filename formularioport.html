@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>   
+    <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+    <div class="card" >
+        <h1> Vamos personalizar seu portfólio?</h1>
+        <p> Preencha as informações abaixo:</p>
+
+        <input type="text" id="nome" placeholder="Nome profissional">
+        <input type="text" id="profissao" placeholder="Profissão">      
+        <input type="text" id="empresa" placeholder="Nome da empresa">
+        <input type="tel" id="telefone" placeholder="(00) 0000-0000">
+        <input type="text" id="email" placeholder="Email">
+        <input type="text" id="linkedin" placeholder="Link do LinkedIn">
+        <input type="url" id="instagram" placeholder="Link do Instagram">
+        <input type="text" id="endereco" placeholder="Endereço completo">
+        <input type="text" id="cidade" placeholder="Cidade">          
+
+        <p>Insira a foto do perfil:</p>
+        <input type="file" id="perfil" accept="image/*">
+
+        <p>Agora insira até 3 serviços e imagens:</p>
+        <input type="text" id="serv1" placeholder="Serviço 1">
+        <input type="file" id="ftserv1" accept="image/*">
+        <input type="text" id="serv2" placeholder="Serviço 2">
+        <input type="file" id="ftserv2"accept="image/*">
+        <input type="text" id="serv3" placeholder="Serviço 3">
+        <input type="file" id="ftserv3" accept="image/*">
+        
+        <button onclick="gerar()">Criar Portfólio</button>   
+        
+        <div id="res">
+            <img id="fotoperfil">
+            <div id="dados"></div>   
+            <div id="serv"></div>         
+        </div>
+
+    </div>
+    
+    <script>                
+        function gerar() {
+            let nome = document.getElementById("nome").value;
+            let profissao = document.getElementById("profissao").value;
+            let empresa = document.getElementById("empresa").value;
+            let telefone = document.getElementById("telefone").value;
+            let email = document.getElementById("email").value;
+            let linkedin = document.getElementById("linkedin").value;
+            let instagram = document.getElementById("instagram").value;
+            let endereco = document.getElementById("endereco").value;
+            let cidade = document.getElementById("cidade").value;   
+           
+           
+            let ftperfil = document.getElementById("perfil").files[0];
+            
+            if (ftperfil) {
+                document.getElementById("fotoperfil").src = URL.createObjectURL(ftperfil);
+            }
+                      
+            let serv1 = document.getElementById("serv1").value;
+            let ftserv1 = document.getElementById("ftserv1").files[0];            
+            if (ftserv1) {
+                document.getElementById("ftserv1").src = URL.createObjectURL(ftserv1);
+            }
+
+            let serv2 = document.getElementById("serv2").value;
+            let ftserv2 = document.getElementById("ftserv2").files[0];            
+            if (ftserv2) {
+                document.getElementById("ftserv2").src = URL.createObjectURL(ftserv2);
+            }
+
+            let serv3 = document.getElementById("serv3").value;
+            let ftserv3 = document.getElementById("ftserv3").files[0];            
+            if (ftserv3) {
+                document.getElementById("ftserv3").src = URL.createObjectURL(ftserv3);
+            }
+            
+            document.getElementById("dados").innerHTML = `
+            <p>${nome}</p>
+            <p>${profissao}</p>
+            <p>${empresa}</p>
+            <p>${telefone}</p>
+            <p>${email}</p>
+            <p>${linkedin}</p>
+            <p>${instagram}</p>
+            <p>${endereco}</p>
+            <p>${cidade}</p>`;
+
+            document.getElementById("serv").innerHTML = `                     
+            <p>${serv1}</p>
+            ${ftserv1}            
+            <p>${serv2}</p>
+            ${ftserv2}  
+            <p>${serv3}</p>
+            ${ftserv3} `;
+        }
+                
+
+    </script>
+    
+</body>
+
+</html>
